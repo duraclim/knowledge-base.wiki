@@ -8,6 +8,8 @@ Our team relies on Zapier and Pabbly to automate workflows across different apps
 
 # Automation Naming Conventions
 
+> _Note: The following guide uses Zapier as a reference for ease of explanation. All principles outlined here apply equally to Zapier, Pabbly and Pipedrive automations._
+
 A good rule of thumb is to use a **Source → Action/Outcome** structure (or Source → Destination).
 This immediately tells you (and anyone else looking at the Zap) what the Zap is doing and where the data is flowing.
 
