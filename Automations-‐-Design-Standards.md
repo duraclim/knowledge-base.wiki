@@ -6,8 +6,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Motto
 
-> "Efficiency is intelligent laziness." 
-> – David Dunham
+> _"Efficiency is intelligent laziness." – David Dunham_
 
 ### What It Means
 
@@ -30,8 +29,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Motto
 
-> “Simplicity is the ultimate sophistication.”
-> – Leonardo da Vinci
+> _“Simplicity is the ultimate sophistication.” – Leonardo da Vinci_
 
 ### What It Means
 
@@ -53,7 +51,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Motto
 
-> "Design today for tomorrow’s demand.”
+> _"Design today for tomorrow’s demand.”_
 
 ### What It Means
 
@@ -96,7 +94,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Motto
 
-> “There is nothing so useless as doing efficiently that which should not be done at all.” – Peter Drucker
+> _“There is nothing so useless as doing efficiently that which should not be done at all.” – Peter Drucker_
 
 ### What It Means
 
@@ -120,7 +118,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Motto
 
-> “If it’s too fragile to change, it’s not maintainable.”
+> _“If it’s too fragile to change, it’s not maintainable.”_
 
 ### What It Means
 
@@ -143,7 +141,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Motto
 
-> “If you don’t design for failure, you’re designing for it to happen silently.”
+> _“If you don’t design for failure, you’re designing for it to happen silently.”_
 
 ### What It Means
 
