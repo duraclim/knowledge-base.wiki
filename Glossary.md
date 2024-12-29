@@ -7,6 +7,10 @@ We generally use APIs to extend Zapier's functionality into applications that it
 
 > _Note : Zapier is actually nothing more than a friendly visual builder that sends API requests in the background, without requiring the user to have knowledge of how APIs work._
 
+### Access Token
+
+An access token is a type of credential used by APIs in order to allow fetching or manipulation of resources within the API's software. Access Tokens are usually acquired through an OAuth 2.0 authentication flow.
+
 ### Asana
 
 [Asana](https://app.asana.com) is our collaborative platform (equivalent to Atlassian's Jira) used to assign tasks within the team and keep track of projects' progress and due dates.
@@ -45,6 +49,9 @@ Stands for _Field Service Management_. It's the software we use to dispatch our 
 
 A Pab is a term that refers to an automation built on the Pabbly platform. It is made of a trigger and subsequent actions.
 
+### Refresh Token
+
+A refresh token is a type of credential used to acquire a new access token after the previous one expires. It is usually acquired through the same OAuth 2.0 authentication flow that provides the access token.
 
 ### Shared Drive
 
