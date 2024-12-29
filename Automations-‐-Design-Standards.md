@@ -4,6 +4,11 @@ These are meant to ensure that every automation meets the following core criteri
 
 # 1. Efficiency
 
+### Motto
+
+> "Efficiency is intelligent laziness." 
+> – David Dunham
+
 ### What It Means
 
 * **Resource Efficiency**: Minimize the time, tasks, and API calls needed to accomplish the task.
@@ -21,12 +26,12 @@ These are meant to ensure that every automation meets the following core criteri
 * **Batch Updates:** If you need to process multiple items, consider batching them in a single step (where applicable) instead of running the same action repeatedly.
 * **Divergent Thinking**: Start by drafting multiple designs and considering multiple approaches towards the desired outcome, in order to find the most efficient.
 
+# 2. Simplicity
+
 ### Motto
 
-> "Efficiency is intelligent laziness." 
-> – David Dunham
-
-# 2. Simplicity
+> “Simplicity is the ultimate sophistication.”
+> – Leonardo da Vinci
 
 ### What It Means
 
@@ -44,12 +49,11 @@ These are meant to ensure that every automation meets the following core criteri
 * **Limit Conditionals:** Try to avoid overly nested conditions or multiple parallel paths when a simpler approach exists.
 * **Document the “Why”:** Briefly note the purpose of the automation so future maintainers understand the context.
 
+# 3. Scalability
+
 ### Motto
 
-> “Simplicity is the ultimate sophistication.”
-> – Leonardo da Vinci
-
-# 3. Scalability
+> "Design today for tomorrow’s demand.”
 
 ### What It Means
 
@@ -88,31 +92,40 @@ These are meant to ensure that every automation meets the following core criteri
 >
 > **Reference:** https://help.zapier.com/hc/en-us/articles/8496308527629-Create-reusable-Zaps-with-Sub-Zaps
 
-# 4. Usefulness (Business Alignment)
+# 4. Business Alignment
+
+### Motto
+
+> “There is nothing so useless as doing efficiently that which should not be done at all.” – Peter Drucker
 
 ### What It Means
 
-* Supports Real Business Needs: The automation has a clear, measurable impact on the organization.
-* Delivers Tangible Value: Either by saving time, cutting costs, or providing necessary insights.
+* **Supports Real Business Needs:** The automation has a clear, measurable impact on the organization.
+* **Delivers Tangible Value:** Either by saving time, cutting costs, or providing necessary insights. Never automate simply for the sake of automation itself.
 
 ### Key Questions
 
+* Does the automation accurately and reliably solve the initial issue/request?
 * Does this automation directly align with a business goal (e.g., lead conversion, customer retention)?
 * What is the ROI on creating and maintaining this automation?
 * Can we measure the success (KPIs or metrics) once this is deployed?
 
 ### Best Practices
 
-* Stakeholder Involvement: Work closely with the teams who will benefit from the automation to ensure it addresses their pain points.
-* Define Success Metrics: Track metrics like time saved, error reduction, or revenue impact.
-* Continuous Feedback: Gather feedback from end-users to refine the process over time.
+* **Stakeholder Involvement:** Work closely with the teams who will benefit from the automation to ensure it addresses their pain points.
+* **Define Success Metrics:** Consult with your PM/Supervisor to track metrics like time saved, error reduction, or revenue impact.
+* **Continuous Feedback:** Gather feedback from end-users to refine the process over time.
 
 # 5. Maintainability
 
+### Motto
+
+> “If it’s too fragile to change, it’s not maintainable.”
+
 ### What It Means
 
-* Long-Term Upkeep: Automations should be easy to update as apps, data structures, or business logic change.
-* Collaboration & Handover: Different team members might maintain or troubleshoot the automation.
+* **Long-Term Upkeep:** Automations should be easy to update as apps, data structures, or business logic change.
+* **Collaboration & Handover:** Different team members might maintain or troubleshoot the automation.
 
 ### Key Questions
 
@@ -121,16 +134,21 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Best Practices
 
-* Version Control: Keep a history of changes (and reasons for them) in a shared doc or Wiki.
-* Naming & Comments: Use descriptive names for variables, steps, and references.
-* Regular Reviews: Set a schedule to revisit automations and confirm they’re still aligned with current processes.
+* **Version Control:** Keep a history of changes (and reasons for them) on the Miro documentation.
+* **Naming & Comments:** Use descriptive names for variables, steps, and references.
+* **Regular Reviews:** Set a schedule to revisit automations and confirm they’re still aligned with current processes.
+* **Clear Documentation:** Make sure the Miro documentation is as detailed as possible. Always assume the reader has zero knowledge of the automation, its context or its purpose.
 
 # 7. Resilience
 
+### Motto
+
+> “If you don’t design for failure, you’re designing for it to happen silently.”
+
 ### What It Means
 
-* Avoid Downtime: Automations that fail silently can cause data loss or process breaks.
-* Graceful Error Handling: If something goes wrong, the system should alert the right people and, if possible, retry or fail without disrupting downstream processes.
+* **Avoid Downtime:** Automations that fail silently can cause data loss or operation breaks.
+* **Graceful Error Handling:** If something goes wrong, the system should alert the right people and, if possible, retry or fail without disrupting downstream processes.
 
 ### Key Questions
 
@@ -139,27 +157,19 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Best Practices
 
-* Use Filters & Error Handlers: Catch errors and handle them proactively.
-* Test Extreme Scenarios: Validate how the automation behaves with large data sets or unexpected inputs.
-* Implement Notifications: Send error alerts to a Slack channel or email group.
+* **Use Filters & Error Handlers:** Catch errors and handle them proactively. Make sure to implement error handling in critical points of the code (in the case of a Python or JS task).
+* **Test Extreme Scenarios:** Validate how the automation behaves with large data sets or unexpected inputs.
+* **Implement Notifications:** Send error alerts to a Slack channel or email group.
 
 # Bringing It All Together
 
 ### Key Criteria
 
-* Efficiency: Minimize waste and optimize performance.
-* Simplicity: Keep it clear and easy to understand.
-* Scalability: Ensure it can handle future growth or feature additions.
-* Usefulness: Tie it to real business needs and outcomes.
-* Maintainability: Make sure it’s easy to update, troubleshoot, and hand off.
-* Resilience: Plan for errors and ensure the automation can handle edge cases gracefully.
+* **Efficiency:** Minimize waste and optimize performance.
+* **Simplicity:** Keep it clear, simple and easy to understand.
+* **Scalability:** Ensure it can handle future growth or feature additions.
+* **Business Alignment:** Tie it to real business needs and outcomes.
+* **Maintainability:** Make sure it’s easy to update, troubleshoot, and hand off.
+* **Resilience:** Plan for errors and ensure the automation can handle edge cases gracefully.
 
-### Quick Checklist
-
-* Business Alignment: Verify the automation’s purpose and goals.
-* Technical Feasibility: Confirm you have the right tools/apps and API access.
-* User Feedback: Check with stakeholders who will use or benefit from the automation.
-* Documentation: Draft concise notes on what each step does, how it’s configured, and any relevant logic or formulas.
-* Testing: Thoroughly test typical and edge-case scenarios before going live.
-
-With these guidelines in mind, each automation you conceive will be robust, aligned with organizational goals, and positioned to deliver ongoing value to the team.
+**With these guidelines in mind, each automation you conceive will be robust, aligned with organizational goals, and positioned to deliver ongoing value to the team.**
