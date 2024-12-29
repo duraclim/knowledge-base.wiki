@@ -46,12 +46,23 @@ By default, Zapier and Pabbly will name these based on the app and action, but y
 
 ### Identify the Purpose
 
-* **For triggers:** “[What the trigger does]”.
-* **For actions:** “[What the action does]”.
-* **For filters/paths:** “Only continue if [Condition]” (Filter) or “Split on [Condition]” (Paths).
-* **For formatting steps:** “[What the formatting does]”.
-* **For delays:** “[Wait for x]” or “[Wait until x]”.
-* **For API requests:** “[Method] - [What the request does]” (Possible methods include GET, POST, PUT, PATCH or DELETE).
+**For triggers:** “[What the trigger does]”.
+> _Example : New Job Completed in Jobber_
+
+**For actions:** “[What the action does]”.
+> _Example : Send Slack message To 'it-testing' channel_
+
+**For filters/paths:** “Only continue if [Condition]” (Filter) or “Split on [Condition]” (Paths).
+> _Example : Only continue if Email exists | Split on Job Source_
+
+**For formatting steps:** “[What the formatting does]”.
+> _Example : Format completion date to ISO 8601 format_
+
+**For delays:** “[Wait for x]” or “[Wait until x]”.
+> _Example : Delay for 15 minutes_
+
+**For API requests:** “[Method] - [What the request does]” (Possible methods include GET, POST, PUT, PATCH or DELETE).
+> _Example : POST - Create Draft Invoice in Square_
 
 
 ### Use a Short, Action-Oriented Description
