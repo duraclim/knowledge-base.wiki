@@ -1,6 +1,10 @@
-Below are some guidelines that that **must be followed** in order to maintain clear, consistent, and descriptive naming conventions for Zapier/Pabbly automations and the steps within them.
+# Introduction
 
-Adhering to these guidelines is essential for team collaboration and ease of use.
+Our team relies on Zapier to automate workflows across different apps and services. Clear, consistent naming helps us:
+
+* Understand where data comes from and where it’s going.
+* Reduce confusion when onboarding new team members.
+* Make it easier to review, update, or troubleshoot Zaps.
 
 ***
 
