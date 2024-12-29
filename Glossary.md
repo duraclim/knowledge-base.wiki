@@ -3,7 +3,7 @@
 ### API
 Stands for _Application Programming Interface_. It's a structured way for different software applications to communicate with each other. It defines a set of rules and protocols that one program can follow to request and exchange data or functionality from another program.
 
-We generally use APIs to extend Zapier's functionality into applications that it doesn't support natively, such as Agendrix, Square, etc.
+We generally use APIs to extend Zapier and Pabbly's functionality into applications they don't support natively, such as Agendrix, Square, etc.
 
 > _Note : Zapier is actually nothing more than a friendly visual builder that sends API requests in the background, without requiring the user to have knowledge of how APIs work._
 
