@@ -37,6 +37,10 @@ Stands for _Customer Relationship Management_. It's the software that allows us 
 ### FSM
 Stands for _Field Service Management_. It's the software we use to dispatch our field technicians and assign them onto cleaning/inspection/installation jobs for customers that book our service. It is the natural extension of our CRM software. Our current FSM (as of 29.12.2024) is [Jobber](https://www.getjobber.com/).
 
+### Jobber
+
+Jobber is our FSM software. Refer to FSM in the glossary for further details.
+
 ### Jotform
 
 [Jotform](https://www.jotform.com/) is a software we use to create forms for internal company usage. In the context of IT operations, Jotforms (the term we use for forms created on the platform) are usually used to trigger a Zap or a Pab upon reception of a new submission.
@@ -48,6 +52,14 @@ Stands for _Field Service Management_. It's the software we use to dispatch our 
 ### Pab
 
 A Pab is a term that refers to an automation built on the Pabbly platform. It is made of a trigger and subsequent actions.
+
+### Pabbly
+
+Pabbly is an automation platform we use to build no-code integrations between multiple apps. It is equivalent to Zapier but slightly cheaper in terms of its pricing per task. We typically use it for high-volume automations.
+
+### Pipedrive
+
+Pipedrive is our CRM software. Refer to CRM in the glossary for further details.
 
 ### Refresh Token
 
@@ -65,3 +77,6 @@ A task is one step within an automation. Zapier and Pabbly's billing model is ba
 
 A Zap is a term that refers to an automation built on the Zapier platform. It is made of a trigger and subsequent actions.
 
+### Zapier
+
+Zapier is an automation platform we use to build no-code integrations between applications. It is equivalent to Zapier but slightly more user-friendly, reliable and easier to troubleshoot. It's slightly more expensive however, which is why we tend to use it for less volume-heavy automations, as well as automations which require a higher degree of reliability.
