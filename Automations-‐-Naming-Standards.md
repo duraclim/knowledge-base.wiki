@@ -6,8 +6,6 @@ Our team relies on Zapier to automate workflows across different apps and servic
 * Reduce confusion when onboarding new team members.
 * Make it easier to review, update, or troubleshoot Zaps.
 
-***
-
 # Automation Naming Conventions
 
 A good rule of thumb is to use a **Source → Action/Outcome** structure (or Source → Destination).
