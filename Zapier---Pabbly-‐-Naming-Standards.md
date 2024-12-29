@@ -54,7 +54,7 @@ This makes it easier to see at a glance what the step is doing without having to
 If you’re going to title a Filter step as _“Filter - [Condition]”_ do it that way every time.
 This consistency helps teammates parse the workflow quickly.
 
-# 3. General Best Practices
+# General Best Practices
 
 * **Standardize on Tense:** Use either verb-based action (“Update,” “Create,” “Send”) or noun-based descriptions (“Data Update,” “New Record Creation”)—but be consistent within your team.
 * **Use Common Abbreviations Wisely:** If your team frequently uses abbreviations (e.g., CRM, QA), define them in a short team-wide guide so everyone knows what they mean.
