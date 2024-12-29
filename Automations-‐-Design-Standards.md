@@ -63,7 +63,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 ### Best Practices
 
-* **Modular Steps:** Break workflows into smaller, reusable segments (e.g., a sub-Zap approach if using Zapier. See [below](https://help.zapier.com/hc/en-us/articles/8496308527629-Create-reusable-Zaps-with-Sub-Zaps) for further details).
+* **Modular Steps:** Break workflows into smaller, reusable segments (e.g., a sub-Zap approach if using Zapier. See [below](https://github.com/duraclim/knowledge-base/wiki/Automations-%E2%80%90-Design-Standards/_edit#sub-zap-methodology) for further details).
 * **Avoid Hard-Coded Values:** Store key parameters in environment variables or variables that can be easily updated.
 * **Design for Extensibility:** If you anticipate new apps or data fields, keep them in mind during initial setup.
 
