@@ -1,3 +1,7 @@
+Below are some guidelines that that **must be followed** in order to maintain clear, consistent, and descriptive naming conventions for Zapier/Pabbly automations and the steps within them. Adhering to these guidelines is essential for team collaboration and ease of use.
+
+***
+
 # Automation Naming Conventions
 
 A good rule of thumb is to use a **Source → Action/Outcome** structure (or Source → Destination).
