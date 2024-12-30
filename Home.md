@@ -1,4 +1,4 @@
-Welcome to the knowledge base of Duraclim's IT department !
+Welcome to the knowledge base of Duraclim's IT department ! 📖 
 
 This is our central hub of knowledge—your one-stop resource for documentation, guidelines, references, and best practices.
 
