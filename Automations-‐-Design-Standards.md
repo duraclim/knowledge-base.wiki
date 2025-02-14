@@ -25,6 +25,8 @@ These are meant to ensure that every automation meets the following core criteri
 * **Batch Updates:** If you need to process multiple items, consider batching them in a single step (where applicable) instead of running the same action repeatedly.
 * **Divergent Thinking**: Start by drafting multiple designs and considering multiple approaches towards the desired outcome, in order to find the most efficient.
 
+
+
 ![image](https://github.com/user-attachments/assets/b69bb8dd-b598-4a2b-97da-b5c22f7956b5)
 
 
