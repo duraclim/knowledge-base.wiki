@@ -52,6 +52,9 @@ These are meant to ensure that every automation meets the following core criteri
 * **Limit Conditionals:** Try to avoid overly nested conditions or multiple parallel paths when a simpler approach exists.
 * **Document the “Why”:** Briefly note the purpose of the automation so future maintainers understand the context.
 
+![image](https://github.com/user-attachments/assets/e8f1ae05-cc24-4ab3-89fa-08ab25d95c37)
+
+
 # 3. Scalability
 
 ### Motto
