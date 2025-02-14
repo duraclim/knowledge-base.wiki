@@ -125,6 +125,9 @@ These are meant to ensure that every automation meets the following core criteri
 * **Define Success Metrics:** Consult with your PM/Supervisor to track metrics like time saved, error reduction, or revenue impact.
 * **Continuous Feedback:** Gather feedback from end-users to refine the process over time.
 
+![image](https://github.com/user-attachments/assets/fdccbc16-0cb3-4292-bbf0-a6f7e7b42e1b)
+
+
 # 5. Maintainability
 
 ### Motto
@@ -148,6 +151,9 @@ These are meant to ensure that every automation meets the following core criteri
 * **Regular Reviews:** Set a schedule to revisit automations and confirm they’re still aligned with current processes.
 * **Clear Documentation:** Make sure the Miro documentation is as detailed as possible. Always assume the reader has zero knowledge of the automation, its context or its purpose.
 
+![image](https://github.com/user-attachments/assets/11bac92c-dd07-4cb3-ba10-f61703ffb82c)
+
+
 # 7. Resilience
 
 ### Motto
@@ -169,6 +175,9 @@ These are meant to ensure that every automation meets the following core criteri
 * **Use Filters & Error Handlers:** Catch errors and handle them proactively. Make sure to implement error handling in critical points of the code (in the case of a Python or JS task).
 * **Test Extreme Scenarios:** Validate how the automation behaves with large data sets or unexpected inputs.
 * **Implement Notifications:** Send error alerts to a Slack channel or email group.
+
+![image](https://github.com/user-attachments/assets/f22df7d5-66af-464c-8304-500716388540)
+
 
 # Bringing It All Together
 
