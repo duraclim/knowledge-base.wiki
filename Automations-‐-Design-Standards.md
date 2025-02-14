@@ -27,7 +27,7 @@ These are meant to ensure that every automation meets the following core criteri
 
 
 
-![image](https://github.com/user-attachments/assets/b69bb8dd-b598-4a2b-97da-b5c22f7956b5)
+![image](https://github.com/user-attachments/assets/6226c948-883e-4230-b6e1-f803cf918ba2)
 
 
 # 2. Simplicity
