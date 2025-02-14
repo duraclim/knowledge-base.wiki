@@ -98,6 +98,9 @@ These are meant to ensure that every automation meets the following core criteri
 >
 > **Reference:** https://help.zapier.com/hc/en-us/articles/8496308527629-Create-reusable-Zaps-with-Sub-Zaps
 
+![image](https://github.com/user-attachments/assets/22c829f6-756f-4147-b9e7-2a7d9bf1a52e)
+
+
 # 4. Business Alignment
 
 ### Motto
