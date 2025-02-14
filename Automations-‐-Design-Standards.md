@@ -151,7 +151,7 @@ These are meant to ensure that every automation meets the following core criteri
 * **Regular Reviews:** Set a schedule to revisit automations and confirm they’re still aligned with current processes.
 * **Clear Documentation:** Make sure the Miro documentation is as detailed as possible. Always assume the reader has zero knowledge of the automation, its context or its purpose.
 
-![image](https://github.com/user-attachments/assets/11bac92c-dd07-4cb3-ba10-f61703ffb82c)
+![image](https://github.com/user-attachments/assets/823f60be-9758-46a2-8cea-c479d47f7ecf)
 
 
 # 7. Resilience
@@ -176,7 +176,7 @@ These are meant to ensure that every automation meets the following core criteri
 * **Test Extreme Scenarios:** Validate how the automation behaves with large data sets or unexpected inputs.
 * **Implement Notifications:** Send error alerts to a Slack channel or email group.
 
-![image](https://github.com/user-attachments/assets/f22df7d5-66af-464c-8304-500716388540)
+![image](https://github.com/user-attachments/assets/6bd63905-bfdb-4f5a-9903-53d288c9d426)
 
 
 # Bringing It All Together
